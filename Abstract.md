@@ -72,4 +72,4 @@ Words are spaced out by translating the canvas context by `glyphSize`.
 
 Line breaks are dealt with by `tardisDraw`, which accepts the 1 or 2 "letters" forming each "glyph" as arguments.
 
-The lower level drawing details are handled by the `SVGRenderingContext`, which we are in the process of migrating to from <canvas>
+The lower level drawing details are handled by the `SVGRenderingContext`, which we are in the process of migrating to from `<canvas>`.
