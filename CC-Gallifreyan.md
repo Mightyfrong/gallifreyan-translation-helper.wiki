@@ -55,7 +55,7 @@ The initial coordinates for the words baseline are set and the [general draw obj
 Then the array of characters is processed for each word and each group of characters.
 Grouping of characters makes resizing of the base necessary. The index for the current position within the group is determined and used as a resizing factor and the [character is drawn](#Character-Drawing-CCG).
 
-### Grouping (CCG)
+## Grouping (CCG)
 **ccGrouped.groups(input)** returns a multidimensional array of grouped characters. It initiates the sentence array and loops through the whitespace-splitted input.
 The word group is initiated.
 The following loop iterates over each character of the word, sets the current character, occasionally overrides single characters to double ones (th, ng) and corrects the index in this case.
@@ -68,7 +68,7 @@ The group is then pushed to the last word.
 
 **ccGrouped.setOffset()** sets the resizing, and positioning offset. It also sets the carriage return to true to have the characters drawn at the same x-position on the canvas.
 
-### Character Drawing (CCG)
+## Character Drawing (CCG)
 **ccDraw(ctx, letter, grouped)** actually draws a character to the canvas. X and y coordiantes are set. If not grouped the x-"pointer" is set to the next characters position, if the end of the viewport is reached the next line is set.
 
 Since the actual drawing instructions are part of the ccBase- and ccDeco-objects these are simply called by the passed character.
