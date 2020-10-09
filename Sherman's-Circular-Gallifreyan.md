@@ -1,4 +1,4 @@
-# Setup.js
+# setup.js
 Defines basic variables
 
 * const consonant = 30; // radius of consonants
@@ -63,7 +63,7 @@ The input is processed, canvas size set and characters stacked before iterating 
 * glyph: glyphs dimension object
 * option: object to shortify user selected options
 
-### Translation
+## Translation
 **render(input)** is the main wrapper for the algorithm and is passed the actual input. It retrieves the users settings for the translation, sets up the initial coordinates for the words baseline, sets up an [array of characters](#Grouping-SCG) and sets the canvas size according to the number of (grouped) characters or the size of word circles.
 
 Then the array of characters is processed for each word and each group of characters.
@@ -73,10 +73,10 @@ The positioning offsets for drawing of the current character in relation to the 
 
 Sherman's takes the phonetical [k or s instead of c](#Replacements). C and single q are "allowed" in names only so there is a reminder thrown if these characters are detected.
 
-### Replacements
+## Replacements
 **replacements(word)** returns the full word after converting c to k or s depending on position, following vowel, or reduced ck, if selected. ß is always replaced with ss.
 
-### Grouping (SCG)
+## Grouping (SCG)
 **shermansGrouped.groups(input)** returns a multidimensional array of grouped characters. It initiates the sentence array and loops through the whitespace-splitted input.
 The word group is initiated and the word optionally converted in regards of [c-handling](#Replacements).
 The following loop iterates over each character of the word, sets the current character, occasionally overrides single characters to double ones (like th, gh, ng, etc.) and corrects the index in this case.
@@ -99,7 +99,7 @@ The group is then pushed to the last word.
 
 It also sets the carriage return to true to have the characters drawn at the same x-position on the canvas.
 
-### Character Drawing
+## Character Drawing
 **shermansDraw(ctx, letter, grouped, thicknumberline)** actually draws a character to the canvas. X and y coordiantes are set. If not grouped the x-"pointer" is set to the next characters / word-circle position, if the end of the viewport is reached the next line is set.
 Word-circle size and rotation steps, vowel-offsets and relative centers of the characters are set or calculated.
 
