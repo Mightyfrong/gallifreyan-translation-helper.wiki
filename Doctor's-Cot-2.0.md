@@ -132,7 +132,7 @@ The group is then pushed to the last word.
 **doctorsCot2Grouped.setOffset()** sets the resizing for stackes consonants to be displayed as inner circle. It also sets the carriage return to true to have the characters drawn at the same x-position on the canvas.
 
 ## Character Drawing (Doctors' Cot)
-**doctorsCot2Grouped(ctx, letter, grouped)** actually draws a character to the canvas. X and y coordiantes are set. If not grouped the x-"pointer" is set to the next characters position, if the end of the viewport is reached the next line is set.
+**doctorsCot2Draw(ctx, letter, grouped)** actually draws a character to the canvas. X and y coordiantes are set. If not grouped the x-"pointer" is set to the next characters position, if the end of the viewport is reached the next line is set.
 
 Since the actual drawing instructions are part of the cotConsonants- and cotVowels-objects these are simply called by the passed character.
 Also the tilt-factor is set.
@@ -147,6 +147,5 @@ Also the tilt-factor is set.
     if (currentbase && !dc2Consonants.getBase(grouped.group[grouped.offset + 1]))
         dc2Consonants.base[currentbase].draw(ctx, x, y, glyphSize * .4, tilt);
 ```
-Ez as that.
 
 Finally above the letter/group the respective ipa-characters are drawn.
