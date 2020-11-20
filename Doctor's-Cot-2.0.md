@@ -32,7 +32,7 @@ Defines basic variables
 # doctorsCotGlyphs.js
 Contains the construction dictionaries
 
-like other styles Doctor's Cot has a tabular structure of characters alignes within base-rows and decorator-columns. this system distinguisch beween consonants and vowels though. therefore there are two types of classes.
+like other styles Doctor's Cot has a tabular structure of characters alignes within base-rows and decorator-columns. this system distinguishes beween consonants and vowels though. therefore there are two types of classes.
 
 ```js
 export class cotConsonants {
